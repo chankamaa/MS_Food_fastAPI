@@ -65,10 +65,10 @@ orders_db: List[Order] = [
         order_id=1,
         customer_id=1,
         items=[
-            OrderItem(item_id=1, item_name="Margherita Pizza", quantity=2, price=12.99),
-            OrderItem(item_id=5, item_name="Chocolate Brownie", quantity=1, price=5.99)
+            OrderItem(item_id=1, item_name="Margherita Pizza", quantity=2, price=3000),
+            OrderItem(item_id=5, item_name="Chocolate Brownie", quantity=1, price=450)
         ],
-        total_price=31.97,
+        total_price=3450,
         status=OrderStatus.DELIVERED,
         created_at="2026-03-24T11:30:00",
         updated_at="2026-03-24T12:45:00"
@@ -77,10 +77,10 @@ orders_db: List[Order] = [
         order_id=2,
         customer_id=2,
         items=[
-            OrderItem(item_id=2, item_name="Chicken Burger", quantity=1, price=9.99),
-            OrderItem(item_id=3, item_name="Caesar Salad", quantity=1, price=7.99)
+            OrderItem(item_id=2, item_name="Chicken Burger", quantity=1, price=1500),
+            OrderItem(item_id=3, item_name="Caesar Salad", quantity=1, price=700)
         ],
-        total_price=17.98,
+        total_price=2200,
         status=OrderStatus.OUT_FOR_DELIVERY,
         created_at="2026-03-25T10:15:00",
         updated_at="2026-03-25T10:45:00"
@@ -89,9 +89,9 @@ orders_db: List[Order] = [
         order_id=3,
         customer_id=3,
         items=[
-            OrderItem(item_id=4, item_name="Pepperoni Pizza", quantity=1, price=14.99)
+            OrderItem(item_id=4, item_name="Pepperoni Pizza", quantity=1, price=3500)
         ],
-        total_price=14.99,
+        total_price=3500,
         status=OrderStatus.PREPARING,
         created_at="2026-03-25T11:00:00",
         updated_at="2026-03-25T11:00:00"
